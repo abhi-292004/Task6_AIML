@@ -1,0 +1,11 @@
+student_id,student_name,recommended_job,match_score
+1,Abhishek,Data Analyst,57.74
+2,Rahul,Backend Developer,100.0
+3,Priya,Data Scientist,100.0
+4,Amit,Frontend Developer,100.0
+5,Neha,Data Analyst,86.6
+6,Karan,Software Engineer,100.0
+7,Anjali,Machine Learning Engineer,75.0
+8,Rohit,Full Stack Developer,75.0
+9,Sneha,Data Analyst,66.67
+10,Arjun,Data Analyst,66.67

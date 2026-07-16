@@ -1,0 +1,11 @@
+job_id,job_title,required_skills,min_experience
+101,Data Analyst,"Python,SQL,Excel",1
+102,Machine Learning Engineer,"Python,Machine Learning,Scikit-learn",2
+103,Backend Developer,"Java,Spring Boot,MySQL",1
+104,Frontend Developer,"React,JavaScript,HTML,CSS",1
+105,Data Scientist,"Python,TensorFlow,Deep Learning",3
+106,Python Developer,"Python,Django,SQL",2
+107,AI Engineer,"Python,NLP,Machine Learning",3
+108,Full Stack Developer,"React,Node.js,MongoDB",2
+109,Business Analyst,"Excel,Power BI,SQL",1
+110,Software Engineer,"Java,C++,Data Structures",2

@@ -1,0 +1,4 @@
+Accuracy : 0.70
+Precision : 0.70
+Recall : 0.70
+False Positive Rate : 0.03

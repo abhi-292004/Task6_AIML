@@ -1,0 +1,11 @@
+student_id,name,skills,experience,education
+1,Abhishek,"Python,SQL,Pandas,Machine Learning",2,B.Tech
+2,Rahul,"Java,Spring Boot,MySQL",1,B.Tech
+3,Priya,"Python,TensorFlow,Deep Learning",3,M.Tech
+4,Amit,"React,JavaScript,HTML,CSS",2,BCA
+5,Neha,"Python,Power BI,Excel,SQL",1,B.Tech
+6,Karan,"Java,C++,Data Structures",2,B.E
+7,Anjali,"Python,NLP,Scikit-learn",3,M.Tech
+8,Rohit,"Node.js,Express,MongoDB",2,B.Tech
+9,Sneha,"Python,Data Analysis,Excel",1,B.Sc
+10,Arjun,"Machine Learning,Python,SQL",2,B.Tech
